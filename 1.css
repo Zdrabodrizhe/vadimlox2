@@ -1,0 +1,30 @@
+.divGLAV {
+    display: flex;
+    justify-content: center;
+}
+
+.div {
+    width: 100px;
+    height: 100px;
+    border: 1px solid;
+    z-index: 10;
+    position: relative;
+}
+
+.div1,
+.div2,
+.div3,
+.div4 {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    transition: all 0.4 ease;
+    border: 1px solid;
+}
+
+.div:hover.div1 {
+    transform: translateY(200px);
+}
